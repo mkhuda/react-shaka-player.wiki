@@ -42,7 +42,7 @@ function App() {
       <div className="App-main">
         <ReactShakaPlayer
           autoPlay={true}
-          src="https://live-streaming-ruangguru.akamaized.net/live-quiz/8a94a217-2b2f-40d5-a6f6-810bba2232b3/trimmed.mpd"
+          src="https://yourstreamingvideo.mpd"
           playerClassName="player-class-name"
           config={config}
           uiConfig={uiConfig}
