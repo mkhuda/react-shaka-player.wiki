@@ -6,7 +6,7 @@ Some usages and examples:
 
 ```javascript
 import "shaka-player/dist/controls.css";
-import ReactShakaPlayer from "@mkhuda/react-shaka-player";
+import { ReactShakaPlayer } from "@mkhuda/react-shaka-player";
 
 function App() {
   let [mainPlayer, setMainPlayer] = useState({});
